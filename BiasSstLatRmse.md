@@ -8,8 +8,9 @@ Niño3.3_LatExt
 ### Regridding:
 model regridded toward observational grid (using cdms esmf linear method)
 ### Steps (computation):
+ - detrending (if applicable)
  - temporal average
- - regridding
+ - regridding (if applicable)
  - zonal average
  - RMSE computation
 ### Time frequency:
