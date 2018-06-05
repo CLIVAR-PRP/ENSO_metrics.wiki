@@ -19,3 +19,7 @@
   - [SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse)
   - [SeasonalSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLatRmse)
   - [SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse)
+
+* [Reference observations](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
+
+* [Reference regions](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
