@@ -11,20 +11,20 @@ model regridded toward observational grid (using cdms esmf linear method)
 time series are smoothed using a 5 months triangle method
 ### Steps (computation):
  - La Niña detection
-  - interannual anomalies computation
-  - detrending
-  - smoothing
-  - spatial average
-  - La Niña years selection
+   - interannual anomalies computation
+   - detrending
+   - smoothing
+   - spatial average
+   - La Niña years selection
  - metric computation
-  - interannual anomalies computation
-  - detrending
-  - smoothing
-  - December selection
-  - regridding
-  - meridional average
-  - composite creation
-  - RMSE computation
+   - interannual anomalies computation
+   - detrending
+   - smoothing
+   - December selection
+   - regridding
+   - meridional average
+   - composite creation
+   - RMSE computation
 ### Time frequency:
 monthly
 ### Units:
