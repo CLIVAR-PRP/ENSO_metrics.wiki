@@ -1,6 +1,6 @@
 ## Eastern Tropical Precipitation meridional RMSE
 ### Description:
-Computes the meridional root mean square error (RMSE) of eastern tropical climatological (time and zonal average) PR between model and observations.
+Computes the meridional root mean square error (RMSE) of eastern tropical climatological (time and zonal average) PR between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, GPCPv2.3
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
