@@ -1,6 +1,6 @@
 ## Eastern Tropical SST meridional RMSE
 ### Description:
-Computes the meridional root mean square error (RMSE) of eastern tropical climatological (time and zonal average) SST between model and observations.
+Computes the meridional root mean square error (RMSE) of eastern tropical Pacific climatological (time and zonal average) SST between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, HadISST
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
