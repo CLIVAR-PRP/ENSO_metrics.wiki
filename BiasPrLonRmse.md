@@ -2,7 +2,7 @@
 ### Description:
 Computes the zonal root mean square error (RMSE) of equatorial Pacific climatological (time and meridional average) PR between model and observations.
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
-ERA-Interim, HadISST
+ERA-Interim, GPCPv2.3
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
 equatorial Pacific
 ### Regridding:
