@@ -1,6 +1,6 @@
 ## Niño3 SSTA time series of La Niña composite temporal RMSE
 ### Description:
-Computes the temporal root mean square error (RMSE) of Niño3 (spatial average) SST interannual anomalies composited for 6 years time series centred on La Niña events (detected when December Niño3 SSTA<-0.75) between model and observations
+Computes the temporal root mean square error (RMSE) of Niño3 (spatial average) SST interannual anomalies composited for a 6 years time series centred on La Niña events (detected when December Niño3 SSTA<-0.75) between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, HadISST
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
