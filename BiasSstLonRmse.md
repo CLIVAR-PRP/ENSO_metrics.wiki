@@ -1,6 +1,6 @@
 ## Equatorial SST zonal RMSE
 ### Description:
-Computes the zonal root mean square error (RMSE) of equatorial Pacific climatological (time and meridional average) SST between model and observations.
+Computes the zonal root mean square error (RMSE) of equatorial Pacific climatological (time and meridional average) SST between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, HadISST
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
