@@ -18,6 +18,7 @@ Annual-mean climate:
 * Eastern Tropical SST meridional RMSE ([BiasSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLatRmse))
 * Eastern Tropical precipitation meridional RMSE ([BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse))
 * Tropical Taux meridional RMSE ([BiasTauxLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLatRmse))
+
 Seasonal cycle:
 * Equatorial SST zonal Seasonality zonal RMSE ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
 * Eastern Tropical SST meridional Seasonality meridional RMSE ([SeasonalSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLatRmse))
