@@ -21,8 +21,8 @@ Annual-mean climate:
 
 Seasonal cycle:
 * Equatorial SST zonal Seasonality zonal RMSE ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
-* Eastern Tropical SST meridional Seasonality meridional RMSE ([SeasonalSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLatRmse))
-* Eastern Tropical meridional Seasonality meridional RMSE ([SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse))
+* Eastern Tropical SST Seasonality meridional RMSE ([SeasonalSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLatRmse))
+* Eastern Tropical Seasonality meridional RMSE ([SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse))
 
 ENSO amplitude:
 * Niño3 SST standard deviation ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
