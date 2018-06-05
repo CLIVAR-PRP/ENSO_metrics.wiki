@@ -12,16 +12,16 @@ time series are smoothed using a 5 months triangle method
 ### Steps (computation):
  - La Niña detection
    - interannual anomalies computation
-   - detrending
+   - detrending (if applicable)
    - smoothing
    - spatial average
    - La Niña years selection
  - metric computation
    - interannual anomalies computation
-   - detrending
+   - detrending (if applicable)
    - smoothing
    - December selection
-   - regridding
+   - regridding (if applicable)
    - meridional average
    - La Niña composite creation
    - RMSE computation
