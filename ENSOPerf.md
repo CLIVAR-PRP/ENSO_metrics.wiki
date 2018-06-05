@@ -1,15 +1,15 @@
-# Metric collection "ENSO performance in historical simulations"
+## Metric collection "ENSO performance in historical simulations"
 
-## Description
+### Description
 This metric collection is to evaluate the models in terms of mean biases, seasonality and ability to reproduce El Niño and La Niña events.
 
-## Common properties
+### Common properties
 Pre-processing of data:
 * detrending: linear
 * frequency: monthly
 * minimum length of simulation: 120 years
 
-## Metrics
+### Metrics
 
 * ENSO Equatorial SST zonal RMSE (EnsoSSTLonRmse)
 * ENSO Equatorial precipitation zonal RMSE (EnsoPrLonRmse)
