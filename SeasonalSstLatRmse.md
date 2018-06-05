@@ -1,4 +1,4 @@
-## Eastern Tropical SST meridional Seasonality meridional RMSE
+## Eastern Tropical SST Seasonality meridional RMSE
 ### Description:
 Computes the meridional root mean square error (RMSE) of eastern tropical Pacific mean annual cycle (time and zonal average) SST standard deviation between model and observations (the time averaging creates a 12 months mean annual cycle time series from which the standard deviation is computed)
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
