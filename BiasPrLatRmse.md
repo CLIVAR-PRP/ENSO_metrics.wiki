@@ -10,11 +10,11 @@ model regridded toward observational grid (using cdms esmf linear method)
 ### Steps (computation):
  - temporal average
  - regridding
- - Zonal average
+ - zonal average
  - RMSE computation
 ### Time frequency:
 monthly
 ### Units:
-°C
+mm/day
 ### Variable name:
 precipitation (PR)
