@@ -11,7 +11,7 @@ Pre-processing of data:
 
 ### Metrics list
 
-* ENSO Equatorial SST zonal RMSE (EnsoSSTLonRmse)
+* ENSO Equatorial SST zonal RMSE ([EnsoSSTLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSSTLonRmse))
 * ENSO Equatorial precipitation zonal RMSE (EnsoPrLonRmse)
 * ENSO SST meridional RMSE (EnsoLatRmse)
 * 
