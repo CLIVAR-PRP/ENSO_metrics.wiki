@@ -2,7 +2,7 @@
 ***
 ## Tropical Taux meridional RMSE
 ### Description:
-Computes the meridional root mean square error (RMSE) of tropical climatological (time and zonal average) Taux between model and observations.
+Computes the meridional root mean square error (RMSE) of tropical Pacific climatological (time and zonal average) Taux between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, Tropflux
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
