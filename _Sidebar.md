@@ -5,12 +5,12 @@
   - ENSO processes
 
 * Metrics
-  - [BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse)
-  - [BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse)
-  - [BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse)
-  - [BiasSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLatRmse)
   - [BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse)
+  - [BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse)
+  - [BiasSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLatRmse)
+  - [BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse)
   - [BiasTauxLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLatRmse)
+  - [BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse)
   - [EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl)
   - [NinaSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/NinaSstLonRmse)
   - [NinoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/NinoSstLonRmse)
