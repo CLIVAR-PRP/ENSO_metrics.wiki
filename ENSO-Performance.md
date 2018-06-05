@@ -9,7 +9,7 @@ Pre-processing of data:
 * frequency: monthly
 * minimum length of simulation: 120 years
 
-### Metrics
+### Metrics list
 
 * ENSO Equatorial SST zonal RMSE (EnsoSSTLonRmse)
 * ENSO Equatorial precipitation zonal RMSE (EnsoPrLonRmse)
