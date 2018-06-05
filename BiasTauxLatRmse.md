@@ -15,6 +15,6 @@ model regridded toward observational grid (using cdms esmf linear method)
 ### Time frequency:
 monthly
 ### Units:
-10-3 N/m&sup2;
+10&sup-3; N/m&sup2;
 ### Variable name:
 zonal wind stress (Taux)
