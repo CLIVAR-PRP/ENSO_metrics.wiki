@@ -1,3 +1,5 @@
+
+***
 ## Equatorial Taux meridional RMSE
 ### Description:
 Computes the meridional root mean square error (RMSE) of equatorial climatological (time and zonal average) Taux between model and observations.
@@ -16,5 +18,12 @@ model regridded toward observational grid (using cdms esmf linear method)
 monthly
 ### Units:
 10&sup-;&sup3; N/m&sup2;
+***
+
 ### Variable name:
 zonal wind stress (Taux)
+***
+
+***
+
+***
