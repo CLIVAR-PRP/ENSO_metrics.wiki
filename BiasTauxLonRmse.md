@@ -8,8 +8,9 @@ equatorial Pacific
 ### Regridding:
 model regridded toward observational grid (using cdms esmf linear method)
 ### Steps (computation):
+ - detrending (if applicable)
  - temporal average
- - regridding
+ - regridding (if applicable)
  - meridional average
  - RMSE computation
 ### Time frequency:
