@@ -23,7 +23,7 @@ time series are smoothed using a 5 months triangle method
    - December selection
    - regridding
    - meridional average
-   - composite creation
+   - La Niña composite creation
    - RMSE computation
 ### Time frequency:
 monthly
