@@ -1,16 +1,16 @@
-## Equatorial SST zonal RMSE
+## Eastern Tropical SST meridional RMSE
 ### Description:
-Computes the meridional root mean square error (RMSE) of equatorial climatological (time and zonal average) SST between model and observations.
-### Reference observations:
+Computes the meridional root mean square error (RMSE) of eastern tropical climatological (time and zonal average) SST between model and observations.
+### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 ERA-Interim, HadISST
-### Region:
+### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
 Niño3.3_LatExt
 ### Regridding:
 model regridded toward observational grid (using cdms esmf linear method)
 ### Steps (computation):
  - temporal average
  - regridding
- - Zonal average
+ - zonal average
  - RMSE computation
 ### Time frequency:
 monthly
