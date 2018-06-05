@@ -1,0 +1,20 @@
+## Equatorial Precipitation meridional RMSE
+### Description:
+Computes the meridional root mean square error (RMSE) of equatorial climatological (time and zonal average) PR between model and observations.
+### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
+ERA-Interim, GPCPv2.3
+### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
+Niño3.3_LatExt
+### Regridding:
+model regridded toward observational grid (using cdms esmf linear method)
+### Steps (computation):
+ - temporal average
+ - regridding
+ - Zonal average
+ - RMSE computation
+### Time frequency:
+monthly
+### Units:
+°C
+### Variable name:
+precipitation (PR)
