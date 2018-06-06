@@ -7,7 +7,7 @@ This metric collection is to evaluate the models in terms of mean biases, season
 Pre-processing of data:
 * detrending: linear
 * frequency: monthly
-* minimum length of simulation: 120 years
+* minimum length of simulation: 100 years
 
 ### Metrics list
 
