@@ -31,3 +31,5 @@ monthly
 °C
 ### Variable name:
 sea surface temperature (SST)
+### Example:
+![](https://github.com/eguil/ENSO_metrics/blob/master/misc/NinaSstLonRmse.png)
