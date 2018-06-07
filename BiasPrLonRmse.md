@@ -19,3 +19,5 @@ monthly
 mm/day
 ### Variable name:
 precipitation (PR)
+### Example:
+![](https://github.com/eguil/ENSO_metrics/blob/master/misc/BiasPrLonRmse.png)
