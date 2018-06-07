@@ -21,3 +21,5 @@ monthly
 10**-3 N/m&sup2;
 ### Variable name:
 zonal wind stress (Taux)
+### Example:
+![](https://github.com/eguil/ENSO_metrics/blob/master/misc/BiasTauxLatRmse.png)
