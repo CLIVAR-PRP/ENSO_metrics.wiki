@@ -1,6 +1,6 @@
-Welcome to the CLIVAR ENSO metrics package
+**Welcome to the CLIVAR ENSO metrics package**
 
-Introduction [Context and goals](https://github.com/eguil/ENSO_metrics/wiki/Context-Goals)
+The CLIVAR ENSO Metrics package proposes metric collections addressing science questions about the evaluation of ENSO in climate models. It is scientifically managed by the group of ENSO experts from CLIVAR panels and Research Foci. Technically, the project aims to develop a pilot science / IT interface to easily include this package in state-of-the-art model evaluation frameworks. [More on the background here.](https://github.com/eguil/ENSO_metrics/wiki/Context-Goals)
 
 Scientific resources: 
  * [Metric collections](https://github.com/eguil/ENSO_metrics/wiki/Metric-Collections)
