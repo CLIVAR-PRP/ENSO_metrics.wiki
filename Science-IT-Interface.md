@@ -15,4 +15,4 @@ Some internal pre-processing is using CDAT/CDMS, but with a clear separation of 
 
 The next step is to adapt the interface in Fig.1 to the ESMValTool workflow. Initial analysis shows that this first requires relocating a part of the pre-processing in the driver and, second, removing the dependency to CVAT/CDMS.
 
-![PMP ENSO Metrics workflow](https://pagesperso.locean-ipsl.upmc.fr/ericg/workflow_PMP.jpj)
+![PMP ENSO Metrics workflow](https://pagesperso.locean-ipsl.upmc.fr/ericg/workflow_PMP.jpg)
