@@ -9,7 +9,7 @@ The CLIVAR ENSO Metrics package proposes metric collections addressing science q
  * [Science-IT interface](https://github.com/eguil/ENSO_metrics/wiki/Science-IT-Interface)
 
 _Contacts:_
- * CLIVAR ENSO: Eric Guilyardi (<eric.guilyardi@locean-ipsl.upmc.fr>), Yann Planton (<yann.planton@locena-ipsl.upmc.fr>), Andrew Wittenberg (<andrew.wittenberg@noaa.gov>)
+ * CLIVAR ENSO: Eric Guilyardi (<eric.guilyardi@locean-ipsl.upmc.fr>), Yann Planton (<yann.planton@locean-ipsl.upmc.fr>), Andrew Wittenberg (<andrew.wittenberg@noaa.gov>)
  * PCMDI Metrics Package : Peter Gleckler (<gleckler1@llnl.gov>) and Jiwoo Lee (<lee1043@llnl.gov>)
  * ESMValTool: Veronika Eyring (<veronika.eyring@dlr.de>), Axel Lauer (<axel.lauer@dlr.de>)
  
