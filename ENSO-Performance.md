@@ -18,9 +18,9 @@ Annual-mean climate (RMSE):
 * Meridional mean eastern Tropical Pacific precipitation (PR) ([BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse))
 
 Seasonal cycle amplitude (RMSE):
-* Zonal seasonal cycle's amplitude of precipitation (PR) in the equatorial Pacific ([SeasonalPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
+* Zonal seasonal cycle's amplitude of precipitation (PR) in the equatorial Pacific ([SeasonalPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLonRmse))
 * Zonal seasonal cycle's amplitude of sea surface temperature (SST) in the equatorial Pacific ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
-* Zonal seasonal cycle's amplitude of zonal wind stress (Taux) in the equatorial Pacific ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
+* Zonal seasonal cycle's amplitude of zonal wind stress (Taux) in the equatorial Pacific ([SeasonalTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalTauxLonRmse))
 * Meridional seasonal cycle's amplitude in the eastern Tropical Pacific Seasonality meridional RMSE ([SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse))
 
 ENSO amplitude:
