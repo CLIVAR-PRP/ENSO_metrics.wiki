@@ -1,4 +1,4 @@
-## Metric collection "El Niño -- Southern Oscillation (ENSO) performance in historical simulations"
+## Metric collection "El Niño - Southern Oscillation (ENSO) performance in historical simulations"
 
 ### Description
 This metric collection evaluates climate models for both the background climatology (time mean and seasonal cycle) and ENSO properties.
