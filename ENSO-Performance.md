@@ -12,12 +12,10 @@ Pre-processing of data:
 ### Metrics list
 
 Annual-mean climate:
-* Equatorial SST zonal RMSE ([BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse))
-* Equatorial precipitation zonal RMSE ([BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse))
-* Equatorial Taux zonal RMSE ([BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse))
-* Eastern Tropical SST meridional RMSE ([BiasSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLatRmse))
-* Eastern Tropical precipitation meridional RMSE ([BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse))
-* Tropical Taux meridional RMSE ([BiasTauxLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLatRmse))
+* Equatorial Pacific precipitation (PR) zonal RMSE ([BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse))
+* Equatorial Pacific sea surface temperature (SST) zonal RMSE ([BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse))
+* Equatorial Pacific zonal wind stress (Taux) zonal RMSE ([BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse))
+* Eastern Tropical Pacific precipitation (PR) meridional RMSE ([BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse))
 
 Seasonal cycle:
 * Equatorial SST zonal Seasonality zonal RMSE ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
