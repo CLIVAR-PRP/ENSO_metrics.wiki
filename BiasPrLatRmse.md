@@ -28,4 +28,4 @@ The first level shows the diagnostic used to compute the metric and highlight th
 ### Dive down Level 2:
 The second level shows the broader picture to better understand the spatial pattern of the bias: the map of the time-mean in the equatorial Pacific.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_BiasPrLatRmse_diagnostic_divedown02.png" width="10000">
-**Figure 2**: bias of time-mean precipitation (PR) in the equatorial Pacific, measuring mainly the double intertropical convergence zone (ITCZ) bias. The left and right maps show respectively the reference and the model.
+**Figure 2**: bias of time-mean precipitation (PR) in the equatorial Pacific, showing mainly the double intertropical convergence zone (ITCZ) bias. The left and right maps show respectively the reference and the model.
