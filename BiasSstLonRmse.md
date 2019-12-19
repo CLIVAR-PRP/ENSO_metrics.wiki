@@ -1,6 +1,6 @@
-## Equatorial SST zonal RMSE
+## Zonal structure of time-mean SST in the equatorial Pacific
 ### Description:
-Computes the zonal root mean square error (RMSE) of equatorial Pacific climatological (time and meridional average) SST between model and observations
+Computes the zonal root mean square error (RMSE) of equatorial Pacific climatological (time and meridional 5°S-5°N average) SST between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 TropFlux 1979-2018 (main)
 
