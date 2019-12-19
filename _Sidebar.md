@@ -16,6 +16,7 @@
   - [NinoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/NinoSstLonRmse)
   - [NinoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/NinoSstTsRmse)
   - [SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse)
+  - [SeasonalPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLonRmse)
   - [SeasonalSstLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLatRmse)
   - [SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse)
 
