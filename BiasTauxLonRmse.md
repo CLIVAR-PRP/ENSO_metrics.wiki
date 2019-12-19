@@ -18,7 +18,7 @@ model and observations regridded toward a generic 1°x1° grid (using cdms esmf 
 ### Time frequency:
 monthly
 ### Units:
-10<sup>-3</sup> N/m&sup2;
+10<sup>-3</sup> N/m<sup>2</sup>
 ### Variable name:
 zonal wind stress (Taux)
 ### Dive down Level 1:
