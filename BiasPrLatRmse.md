@@ -1,4 +1,4 @@
-## Meridional mean eastern tropical Pacific precipitation (PR)
+## Meridional structure of time-mean precipitation in the eastern tropical Pacific
 ### Description:
 Computes the meridional root mean square error (RMSE) of eastern tropical Pacific (15°S-15°N) climatological (time and zonal 150°W-90°W average) PR between model and observations
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
