@@ -6,7 +6,7 @@ GPCPv2.3 1979-2018 (main)
 
 ERA-Interim 1979-2018
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
-eastern tropical Pacific
+Niño3_LatExt
 ### Regridding:
 model and observations regridded toward a generic 1°x1° grid (using cdms esmf linear method)
 ### Steps (computation):
