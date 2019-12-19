@@ -1,6 +1,6 @@
 ## Meridional structure of the amplitude of the mean seasonal cycle of PR in the eastern Pacific
 ### Description:
-Computes the meridional root mean square error (RMSE) of eastern Pacific amplitude (standard deviation) of the mean annual cycle (zonal 150-90°W average) precipitation (PR) between model and observations (the time averaging creates a 12 months mean annual cycle time series from which the standard deviation is computed)
+Computes the meridional root mean square error (RMSE) of eastern Pacific (15°S-15°N) amplitude (standard deviation) of the mean annual cycle (zonal 150-90°W average) precipitation (PR) between model and observations (the time averaging creates a 12 months mean annual cycle time series from which the standard deviation is computed)
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 GPCPv2.3 1979-2018 (main)
 
