@@ -22,6 +22,6 @@ mm/day
 ### Variable name:
 precipitation (PR)
 ### Dive down Level 1:
-![](https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_BiasPrLatRmse_diagnostic_divedown01_v2.png width="100")
+<img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_BiasPrLatRmse_diagnostic_divedown01_v2.png" width="100">
 
 **Figure 1**: bias in the meridional structure of time-mean precipitation (PR) in the eastern Pacific (150-90°W averaged), measuring mainly the double intertropical convergence zone (ITCZ) bias. The black and blue curves show respectively the reference and the multimodel-mean. The metric, derived is the meridional RMSE between the model curve and the reference curve (multimodel-mean metric values given in the legend).
