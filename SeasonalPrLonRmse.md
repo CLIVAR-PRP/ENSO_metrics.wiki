@@ -1,6 +1,6 @@
 ## Zonal structure of the amplitude of the mean seasonal cycle of PR in the equatorial Pacific
 ### Description:
-Computes the zonal root mean square error (RMSE) of of equatorial Pacific amplitude (standard deviation) of the mean annual cycle (zonal 5°S-5°N average) precipitation (PR) between model and observations (the time averaging creates a 12 months mean annual cycle time series from which the standard deviation is computed)
+Computes the zonal root mean square error (RMSE) of of equatorial Pacific (150°E-90°W) amplitude (standard deviation) of the mean annual cycle (zonal 5°S-5°N average) precipitation (PR) between model and observations (the time averaging creates a 12 months mean annual cycle time series from which the standard deviation is computed)
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 GPCPv2.3 1979-2018 (main)
 
