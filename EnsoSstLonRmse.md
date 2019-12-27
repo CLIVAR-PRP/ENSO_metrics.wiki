@@ -41,7 +41,7 @@ The second level shows the broader picture to better understand the spatial patt
 ### Dive down Level 3:
 The third level is similar to the first, but with La Niña and El Niño composites.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown03.png" width="10000">
-**Figure 3**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing usually the slightly too weak SSTA and reaching too far west (here almost perfect for El Niño and too negative in the western Pacific for La Niña). The blue and red curves show respectively La Niña composite and the El Niño composite, dashed and solid lines show respectively the reference and the model.
+**Figure 3**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing usually the slightly too weak SSTA and reaching too far west (here almost perfect for El Niño and not negative enough in the western Pacific for La Niña). The blue and red curves show respectively La Niña composite and the El Niño composite, dashed and solid lines show respectively the reference and the model.
 ### Dive down Level 4:
 The fourth level is similar to the second, but with La Niña and El Niño composites.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown04.png" width="10000">
