@@ -6,7 +6,7 @@ TropFlux 1979-2018 (main)
 
 ERA-Interim 1979-2018, HadISST 1870-2018
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
-equatorial Pacific
+Niño3.4, equatorial Pacific
 ### Regridding:
 model and observations regridded toward a generic 1°x1° grid (using cdms esmf linear method)
 ### Steps (computation):
