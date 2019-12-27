@@ -33,15 +33,15 @@ sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the main differences between the model and the reference.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: zonal structure of sea surface temperature anomalies (SSTA) in the equatorial Pacific (5°S-5°N averaged), showing the zonal location of SSTA (usually too strong west of the dateline). The black and blue curves show respectively the reference and the model. The metric, derived is the zonal RMSE between the model curve and the reference curve.
+**Figure 1**: zonal structure of sea surface temperature anomalies (SSTA) in the equatorial Pacific (5°S-5°N averaged), showing the zonal location of SSTA (usually too strong west of the dateline; here too strong in the central Pacific). The black and blue curves show respectively the reference and the model. The metric, derived is the zonal RMSE between the model curve and the reference curve.
 ### Dive down Level 2:
 The second level shows the broader picture to better understand the spatial pattern of ENSO: the map of the anomalies in the equatorial Pacific.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown02.png" width="10000">
-**Figure 2**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing mainly the positive SSTA too far west. The left and right maps show respectively the reference and the model.
+**Figure 2**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing usually the SSTA too far west (here too strong in the central Pacific). The left and right maps show respectively the reference and the model.
 ### Dive down Level 3:
 The third level is similar to the first, but with La Niña and El Niño composites.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown03.png" width="10000">
-**Figure 3**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing mainly the slightly too weak SSTA and reaching too far west. The black and blue curves show respectively the reference and the model. The left and right plots show respectively the La Niña composite and the El Niño composite.
+**Figure 3**: sea surface temperature anomalies (SSTA) in the equatorial Pacific, showing usually the slightly too weak SSTA and reaching too far west. The black and blue curves show respectively the reference and the model. The left and right plots show respectively the La Niña composite and the El Niño composite.
 ### Dive down Level 4:
 The fourth level is similar to the second, but with La Niña and El Niño composites.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSstLonRmse_diagnostic_divedown04.png" width="10000">
