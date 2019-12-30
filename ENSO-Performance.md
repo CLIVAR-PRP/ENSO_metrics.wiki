@@ -23,11 +23,9 @@ Seasonal cycle amplitude (RMSE):
 * Zonal seasonal cycle's amplitude of sea surface temperature (SST) in the equatorial Pacific ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
 * Zonal seasonal cycle's amplitude of zonal wind stress (Taux) in the equatorial Pacific ([SeasonalTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalTauxLonRmse))
 
-ENSO amplitude:
-* Niño3 SST standard deviation ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
-
-ENSO phase:
-* Niño3 SSTA time series of El Niño composite temporal RMSE ([NinoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/NinoSstTsRmse))
-* Niño3 SSTA time series of La Niña composite temporal RMSE ([NinaSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/NinaSstTsRmse))
-* Equatorial SSTA of El Niño composite zonal RMSE ([NinoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/NinoSstLonRmse))
-* Equatorial SSTA of La Niña composite zonal RMSE ([NinaSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/NinaSstLonRmse))
+ENSO properties:
+* Zonal SSTA during ENSO ([EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse))
+* Temporal evolution of SSTA centered on ENSO ([EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse))
+* ENSO amplitude ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
+* ENSO seasonal timing ([EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality))
+* ENSO skewness ([EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew))
