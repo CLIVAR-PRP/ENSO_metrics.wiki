@@ -11,7 +11,7 @@ Pre-processing of data:
 
 ### Metrics list
 
-Annual-mean climate (RMSE):
+Time-mean climate (RMSE):
 * Meridional mean eastern Tropical Pacific precipitation (PR) ([BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse))
 * Zonal mean equatorial Pacific precipitation (PR) ([BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse))
 * Zonal mean equatorial Pacific sea surface temperature (SST) ([BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse))
