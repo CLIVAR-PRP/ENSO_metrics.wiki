@@ -10,11 +10,16 @@
   - [BiasPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLonRmse)
   - [BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse)
   - [BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse)
-  - [EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl)
   - [SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse)
   - [SeasonalPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLonRmse)
   - [SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse)
   - [SeasonalTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalTauxLonRmse)
+  - [EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse)
+  - [EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse)
+  - [EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl)
+  - [EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality)
+  - [EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew)
+
 
 * [Reference observations](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 
