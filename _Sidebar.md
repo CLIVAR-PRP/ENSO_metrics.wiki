@@ -20,6 +20,7 @@
   - [EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality)
   - [EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew)
   - [EnsoDuration](https://github.com/eguil/ENSO_metrics/wiki/EnsoDuration)
+  - [EnsoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstdiversity)
 
 * [Reference observations](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 
