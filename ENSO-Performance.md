@@ -29,7 +29,7 @@ ENSO pattern (RMSE):
 ENSO life-cycle (RMSE):
 * Temporal evolution of SSTA centered on ENSO ([EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse))
 
-ENSO properties:
+ENSO properties (absolute value of the relative difference):
 * ENSO amplitude ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
 * ENSO seasonal timing ([EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality))
 * ENSO skewness ([EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew))
