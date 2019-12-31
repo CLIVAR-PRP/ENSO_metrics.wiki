@@ -23,10 +23,10 @@ Seasonal cycle amplitude (RMSE):
 * Zonal seasonal cycle's amplitude of sea surface temperature (SST) in the equatorial Pacific ([SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse))
 * Zonal seasonal cycle's amplitude of zonal wind stress (Taux) in the equatorial Pacific ([SeasonalTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalTauxLonRmse))
 
-ENSO pattern:
+ENSO pattern (RMSE):
 * Zonal SSTA during ENSO ([EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse))
 
-ENSO life-cycle:
+ENSO life-cycle (RMSE):
 * Temporal evolution of SSTA centered on ENSO ([EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse))
 
 ENSO properties:
