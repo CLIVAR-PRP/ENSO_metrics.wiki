@@ -25,10 +25,13 @@ Seasonal cycle amplitude (RMSE):
 
 ENSO pattern:
 * Zonal SSTA during ENSO ([EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse))
+
 ENSO life-cycle:
 * Temporal evolution of SSTA centered on ENSO ([EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse))
+
 ENSO properties:
 * ENSO amplitude ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
 * ENSO seasonal timing ([EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality))
 * ENSO skewness ([EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew))
 * ENSO duration ([EnsoDuration](https://github.com/eguil/ENSO_metrics/wiki/EnsoDuration))
+* Niño diversity ([EnsoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstdiversity))
