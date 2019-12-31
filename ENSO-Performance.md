@@ -34,4 +34,4 @@ ENSO properties:
 * ENSO seasonal timing ([EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality))
 * ENSO skewness ([EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew))
 * ENSO duration ([EnsoDuration](https://github.com/eguil/ENSO_metrics/wiki/EnsoDuration))
-* Niño diversity ([EnsoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstdiversity))
+* Niño diversity ([NinoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/NinoSstdiversity))
