@@ -2,8 +2,8 @@
 * [Context and goals](https://github.com/eguil/ENSO_metrics/wiki/Context-and-Goals)
 * [Metric collections](https://github.com/eguil/ENSO_metrics/wiki/Metric-Collections)
   - [ENSO performance](https://github.com/eguil/ENSO_metrics/wiki/ENSO-Performance)
-  - ENSO teleconnections
-  - ENSO processes
+  - [ENSO teleconnections](https://github.com/eguil/ENSO_metrics/wiki/ENSO-Teleconnections)
+  - [ENSO processes](https://github.com/eguil/ENSO_metrics/wiki/ENSO-Processes)
 * [Science-IT interface](https://github.com/eguil/ENSO_metrics/wiki/Science-IT-Interface)
 * Metrics
   - [BiasPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasPrLatRmse)
