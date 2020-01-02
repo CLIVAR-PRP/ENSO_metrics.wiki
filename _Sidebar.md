@@ -16,11 +16,11 @@
   - [EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse)
   - [EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew)
   - [EnsoSstTsRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstTsRmse)
+  - [NinoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/NinoSstdiversity)
   - [SeasonalPrLatRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLatRmse)
   - [SeasonalPrLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalPrLonRmse)
   - [SeasonalSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalSstLonRmse)
   - [SeasonalTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/SeasonalTauxLonRmse)
-  - [NinoSstdiversity](https://github.com/eguil/ENSO_metrics/wiki/NinoSstdiversity)
 
 * [Reference observations](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 
