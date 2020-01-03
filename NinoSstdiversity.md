@@ -37,7 +37,7 @@ sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_NinoSstDiversity_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: width of zonal location of the maximum SSTA during all El Niño, showing the "diversity" of El Niño events (usually smaller than the reference). The black and blue markers show respectively the reference and the model. The metric, derived is the absolute value of the relative difference: abs((model-ref)/ref).
+**Figure 1**: width of zonal location of the maximum SSTA during all El Niño, showing the "diversity" of El Niño events (usually smaller than the reference). The black and blue markers show respectively the reference and the model. The metric derived is the absolute value of the relative difference: abs((model-ref)/ref).
 ### Dive down Level 2:
 The second level shows the distribution of zonal location of the maximum SSTA during El Niño peak: the ENSO diversity.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_NinoSstDiversity_diagnostic_divedown02.png" width="10000">
