@@ -1,6 +1,6 @@
 ## Coupling between SST anomalies in the eastern equatorial Pacific and Taux anomalies in the western equatorial Pacific
 ### Description:
-Computes surface temperature anomalies (SSTA) in the eastern equatorial Pacific (horizontal Niño3 average) regressed onto zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average).
+Computes sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (horizontal Niño3 average) regressed onto zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average).
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 TropFlux 1979-2018 (main)
 
