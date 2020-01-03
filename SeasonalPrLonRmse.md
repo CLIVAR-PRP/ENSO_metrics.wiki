@@ -25,7 +25,7 @@ precipitation (PR)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the main differences between the model and the reference
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalPrLonRmse_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: bias in the zonal structure of the amplitude of the mean seasonal cycle of precipitation (PR) in the equatorial Pacific (5°S-5°N averaged). The black and blue curves show respectively the reference and the model. The metric, derived is the zonal RMSE between the model curve and the reference curve
+**Figure 1**: bias in the zonal structure of the amplitude of the mean seasonal cycle of precipitation (PR) in the equatorial Pacific (5°S-5°N averaged). The black and blue curves show respectively the reference and the model. The metric derived is the zonal RMSE between the model curve and the reference curve
 ### Dive down Level 2:
 The second level shows the broader picture to better understand the spatial pattern of the bias: the map of the amplitude of the mean seasonal cycle in the equatorial Pacific
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalPrLatRmse_diagnostic_divedown02.png" width="10000">
