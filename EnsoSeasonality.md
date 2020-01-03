@@ -26,7 +26,7 @@ sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSeasonality_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: ratio of winter over spring's standard deviation of sea surface temperature anomalies (SSTA) in the central equatorial Pacific (Niño3.4 averaged), showing the seasonal timing of SSTA (usually weaker than observed, meaning that ENSO occurs too frequently during spring in the models; here slightly too strong seasonal timing). The black and blue markers show respectively the reference and the model. The metric, derived is the absolute value of the relative difference: abs((model-ref)/ref).
+**Figure 1**: ratio of winter over spring's standard deviation of sea surface temperature anomalies (SSTA) in the central equatorial Pacific (Niño3.4 averaged), showing the seasonal timing of SSTA (usually weaker than observed, meaning that ENSO occurs too frequently during spring in the models; here slightly too strong seasonal timing). The black and blue markers show respectively the reference and the model. The metric derived is the absolute value of the relative difference: abs((model-ref)/ref).
 ### Dive down Level 2:
 The second level shows the mean annual structure of the ENSO amplitude: the 12 months standard deviation of the anomalies.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoSeasonality_diagnostic_divedown02.png" width="10000">
