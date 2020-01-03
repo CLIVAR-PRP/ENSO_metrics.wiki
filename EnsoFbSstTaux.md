@@ -26,7 +26,7 @@ monthly
 ### Units:
 % of error
 ### Variable name:
-sea surface height (SSH)
+sea surface temperature (SST)
 zonal wind stress (Taux)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
