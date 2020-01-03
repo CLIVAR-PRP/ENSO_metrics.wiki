@@ -35,7 +35,7 @@ The first level shows the diagnostic used to compute the metric and highlight th
 ### Dive down Level 2:
 The second level tests the hypothesis of a nonlinear relationship between SSTA<0 and SSTA>0.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoFbSstTaux_diagnostic_divedown02.png" width="10000">
-**Figure 2**: scatterplot of sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged) and zonal wind stress anomalies (TauxA) in the western equatorial Pacific (Niño4 averaged), showing the possible nonlinearity in the strength of the SSH-to-SST coupling (usually shows no nonlinearity in both reference and model). The black, blue and red lines and numbers show respectively linear regression computed for all SSTA, SSTA <0 and SSTA>0, the left and right scatterplots show respectively the reference and the model.
+**Figure 2**: scatterplot of sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged) and zonal wind stress anomalies (TauxA) in the western equatorial Pacific (Niño4 averaged), showing the possible nonlinearity in the strength of the SST-to-Taux coupling (usually shows no nonlinearity in both reference and model). The black, blue and red lines and numbers show respectively linear regression computed for all SSTA, SSTA <0 and SSTA>0, the left and right scatterplots show respectively the reference and the model.
 ### Dive down Level 3:
 The third level shows the remote coupling in the equatorial Pacific.
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsoFbSstTaux_diagnostic_divedown03.png" width="10000">
