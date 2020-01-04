@@ -4,7 +4,7 @@ Computes the amount of cooling (warming) by anomalous ocean circulation needed t
 ### [Reference observations:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Observations)
 TropFlux 1979-2018 (main)
 
-ERA-Interim 1979-2018, HadISST 1870-2018
+ERA-Interim 1979-2018
 ### [Region:](https://github.com/eguil/ENSO_metrics/wiki/Reference-Regions)
 Niño3, Niño3.4
 ### Regridding:
