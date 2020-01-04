@@ -35,9 +35,9 @@ sea surface temperature (SST)
 total heat flux (THF)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
-<img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsodSstOce_2_diagnostic_divedown01_v2.png" width="10000">
+<img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsodSstOce_2_diagnostic_divedown01_v2.png" width="10000">
 **Figure 1**: sea surface temperature anomalies (SSTA) caused by anomalous ocean circulation in the eastern equatorial Pacific (Niño3 averaged) during all La Niña (multiplied by -1) and El Niño for 1°C of warming (usually smaller than the reference). The black and blue markers show respectively the reference and the model. The metric derived is the absolute value of the relative difference: abs((model-ref)/ref).
 ### Dive down Level 2:
 The second level shows the evolution of dSST, dSSTthf and dSSToce from June to December.
-<img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_EnsodSstOce_2_diagnostic_divedown02.png" width="10000">
+<img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsodSstOce_2_diagnostic_divedown02.png" width="10000">
 **Figure 2**: temporal evolution of evolution of sea surface temperature anomalies (SSTA), i.e. dSST, SSTA changes by total heat flux anomalies (THFA), i.e. dSSTthf and SSTA changes by anomalous ocean circulation, i.e. dSSToce in the eastern equatorial Pacific (Niño3 averaged) during all La Niña (multiplied by -1) and El Niño for 1°C of warming. Usually SSTA develop too early due to too much warming by dSSToce. The black, blue and red curves show respectively dSST, dSSTthf and dSSToce, dashed and solid lines show respectively the reference and the model.
