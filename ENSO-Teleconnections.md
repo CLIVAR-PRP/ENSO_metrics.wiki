@@ -17,10 +17,6 @@ ENSO pattern (RMSE):
 ENSO properties (absolute value of the relative difference):
 * ENSO amplitude ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
 
-ENSO teleconnections pattern (correlation):
-* spatial precipitation pattern ([EnsoPrMapCorr](https://github.com/eguil/ENSO_metrics/wiki/EnsoPrMapCorr))
-* spatial surface temperature pattern ([EnsoSstMapCorr](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstMapCorr))
-
-ENSO teleconnections pattern (RMSE):
-* spatial precipitation pattern ([EnsoPrMapRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoPrMapRmse))
-* spatial surface temperature pattern ([EnsoSstMapRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstMapRmse))
+ENSO teleconnections pattern (correlation and RMSE):
+* spatial precipitation pattern ([EnsoPrMap](https://github.com/eguil/ENSO_metrics/wiki/EnsoPrMap))
+* spatial surface temperature pattern ([EnsoSstMap](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstMap))
