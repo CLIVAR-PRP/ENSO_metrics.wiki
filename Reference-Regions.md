@@ -12,4 +12,5 @@
 160°E-150°W, 5°S-5°N
 
 <img src="https://github.com/eguil/ENSO_metrics/blob/master/misc/clivar2020_regions.png" width="10000">
-__Figure 1__: Spatial delimitations of the regions defined in the CLIVAR 2020 ENSO metrics package.
+
+**Figure 1**: Spatial delimitations of the regions defined in the CLIVAR 2020 ENSO metrics package.
