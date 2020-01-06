@@ -17,7 +17,7 @@
  - See [Rayner et al. (2003)](https://doi.org/10.1029/2002JD002670)
  - Can be downloaded from https://www.metoffice.gov.uk/hadobs/hadisst/data/download.html
  - Monthly sst is used over the period 1870-2018
-### Tropflux:
+### TropFlux:
  - Tropical (30°S-30°N) daily and monthly fluxes, SST and wind stress from 1979-present mainly derived from a combination of ERA-Interim and ISCCP corrected using Global Tropical Moored Buoy Array data
  - See Praveen Kumar et al. ([2012](https://doi.org/10.1007/s00382-011-1115-0), [2013](https://doi.org/10.1007/s00382-012-1455-4))
  - Can be downloaded from http://www.incois.gov.in/tropflux/tf_products.jsp
