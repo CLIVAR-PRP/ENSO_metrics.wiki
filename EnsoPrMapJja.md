@@ -28,9 +28,9 @@ model and observations regridded toward a generic 1°x1° grid (using cdms esmf 
 monthly
 ### Units:
 mm/day/°C
-### Variable name:
-precipitation (PR)
-sea surface temperature (SST)
+### Variable names:
+ - precipitation (PR)
+ - sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the main differences between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_tel_CNRM-CM5_r1i1p1_EnsoPrMapJja_diagnostic_divedown01_v2.png" width="10000">
