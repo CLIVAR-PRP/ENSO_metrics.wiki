@@ -1,6 +1,6 @@
 ## SSH-SST_feedback: coupling between SSH anomalies and SST anomalies in the eastern equatorial Pacific
 ### Description:
-Computes sea surface height anomalies (SSHA; used as a proxy for subsurface temperature) regressed onto sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (horizontal Niño3 average).
+Computes sea surface height anomalies (SSHA; used as a proxy for subsurface temperature) regressed onto sea surface temperature anomalies (SSTA) both in the eastern equatorial Pacific (horizontal Niño3 average).
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 TropFlux and AVISO 1993-2018 (main)
 
