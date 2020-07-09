@@ -35,7 +35,7 @@ net surface heat flux (NHF; sum of latent and sensible heat fluxes and longwave 
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSstThf_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: scatterplot of sea surface temperature anomalies (SSTA) and net surface heat flux anomalies (NHFA) in the eastern equatorial Pacific (Niño3 averaged), showing the strength of the SST-to-NHF coupling (usually too weak by half; here slightly too strong). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref).
+**Figure 1**: scatterplot of sea surface temperature anomalies (SSTA) and net surface heat flux anomalies (NHFA) in the eastern equatorial Pacific (Niño3 averaged), showing the strength of the SST-to-NHF coupling (usually too weak by half; here slightly too strong). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref)*100.
 ### Dive down Level 2:
 The second level tests the hypothesis of a nonlinear relationship between SSTA<0 and SSTA>0.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSstThf_diagnostic_divedown02.png" width="10000">
