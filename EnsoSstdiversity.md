@@ -23,7 +23,7 @@ model and observations regridded toward a generic 1°x1° grid (using cdms esmf 
  - meridional average
  - smoothed with zonal running average
 #### ENSO events
- - detect December Niño3.4 SSTA > 0.75std (SSTA < -0.75std)
+ - detect December Niño3.4 SSTA < -0.75std (> 0.75std)
 #### Diversity
  - detect the zonal location of the maximum SSTA during all El Niño peak (December)
  - detect the zonal location of the minimum SSTA during all La Niña peak (December)
