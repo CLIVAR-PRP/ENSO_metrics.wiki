@@ -31,6 +31,7 @@ monthly
 % of error
 ### Variable name:
 sea surface height (SSH)
+
 net surface heat flux (NHF; sum of latent and sensible heat fluxes and longwave and shortwave radiations)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
