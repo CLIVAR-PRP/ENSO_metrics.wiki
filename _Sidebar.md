@@ -1,5 +1,7 @@
 [Home](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki)
+
 [Context and goals](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Context-and-Goals)
+
 [Metric collections](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Metric-Collections)
 * [ENSO performance](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/ENSO-Performance)
 * [ENSO teleconnections](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/ENSO-Teleconnections)
