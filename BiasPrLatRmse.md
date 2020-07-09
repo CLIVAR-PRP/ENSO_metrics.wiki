@@ -1,4 +1,4 @@
-## double_ITCZ_bias: Meridional structure of time-mean PR in the eastern Pacific
+## double_ITCZ_bias: meridional structure of time-mean PR in the eastern Pacific
 ### Description:
 Computes the meridional root mean square error (RMSE) of eastern Pacific (15°S-15°N) climatological (time and zonal 150-90°W average) precipitation (PR) between model and observations
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
