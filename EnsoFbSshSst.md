@@ -33,7 +33,7 @@ sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSshSst_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: scatterplot of sea surface height anomalies (SSHA) and sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged), showing the strength of the SSH-to-SST coupling (usually too strong). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref).
+**Figure 1**: scatterplot of sea surface height anomalies (SSHA) and sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged), showing the strength of the SSH-to-SST coupling (usually too strong). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref)*100.
 ### Dive down Level 2:
 The second level tests the hypothesis of a nonlinear relationship between SSHA<0 and SSHA>0.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSshSst_diagnostic_divedown02.png" width="10000">
