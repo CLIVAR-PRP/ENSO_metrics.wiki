@@ -1,6 +1,6 @@
 ## SST-Taux_feedback: coupling between SST anomalies in the eastern equatorial Pacific and Taux anomalies in the western equatorial Pacific
 ### Description:
-Computes sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (horizontal Niño3 average) regressed onto zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average).
+Computes zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average) regressed onto sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (horizontal Niño3 average).
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 TropFlux 1979-2018 (main)
 
@@ -21,8 +21,8 @@ None
  - detrending (if applicable)
  - spatial average
 #### Feedback
- - SSTA regressed onto TauxA (slope)
- - abs((model-ref)/ref)
+ - TauxA regressed onto SSTA (slope)
+ - abs((model-ref)/ref)*100
 ### Time frequency:
 monthly
 ### Units:
@@ -33,7 +33,7 @@ zonal wind stress (Taux)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSstTaux_diagnostic_divedown01_v2.png" width="10000">
-**Figure 1**: scatterplot of sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged) and zonal wind stress anomalies (TauxA) in the western equatorial Pacific (Niño4 averaged), showing the strength of the SST-to-Taux coupling (usually too weak). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref).
+**Figure 1**: scatterplot of sea surface temperature anomalies (SSTA) in the eastern equatorial Pacific (Niño3 averaged) and zonal wind stress anomalies (TauxA) in the western equatorial Pacific (Niño4 averaged), showing the strength of the SST-to-Taux coupling (usually too weak). The black and blue markers show respectively the reference and the model. The metric is based on the slope of the regression and is the absolute value of the relative difference: abs((model-ref)/ref)*100.
 ### Dive down Level 2:
 The second level tests the hypothesis of a nonlinear relationship between SSTA<0 and SSTA>0.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSstTaux_diagnostic_divedown02.png" width="10000">
