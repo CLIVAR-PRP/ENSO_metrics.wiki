@@ -31,7 +31,7 @@ ENSO lifecycle (RMSE):
 
 ENSO properties (absolute value of the relative difference):
 * ENSO amplitude ([ENSO_amplitude](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoAmpl))
-* ENSO asymmetry ([ENSO_asymmetry](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstSkew))
-* ENSO diversity ([ENSO_diversity](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstdiversity))
-* ENSO duration ([ENSO_duration](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoDuration))
 * ENSO seasonal timing ([ENSO_seasonality](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSeasonality))
+* ENSO asymmetry ([ENSO_asymmetry](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstSkew))
+* ENSO duration ([ENSO_duration](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoDuration))
+* ENSO diversity ([ENSO_diversity](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstdiversity))
