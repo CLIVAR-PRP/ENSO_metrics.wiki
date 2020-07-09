@@ -1,6 +1,6 @@
 ## DJF_PR_teleconnection: structure of boreal winter PR anomalies between 60°S-60°N
 ### Description:
-Computes the spatial correlation and root mean square error (RMSE) of global (60°S-60°N) precipitation anomalies (PRA) during boreal winter (DJF averaged) between model and observations
+Computes the spatial root mean square error (RMSE) of global (60°S-60°N) precipitation anomalies (PRA) during boreal winter (DJF averaged) between model and observations
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 TropFlux and GPCPv2.3 1979-2018 (main)
 
@@ -21,7 +21,6 @@ model and observations regridded toward a generic 1°x1° grid (using cdms esmf 
  - regridding (if applicable)
 #### ENSO pattern
  - DJF Niño3.4 SSTA regressed onto DJF PRA global (60°S-60°N)
- - correlation computation
  - RMSE computation
 ### Time frequency:
 monthly
@@ -34,7 +33,7 @@ sea surface temperature (SST)
 The first level shows the diagnostic used to compute the metric and highlight the main differences between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_tel_CNRM-CM5_r1i1p1_EnsoPrMapDjf_diagnostic_divedown01_v2.png" width="10000">
 
-**Figure 1**: structure of precipitation anomalies (PRA) on Earth (between 60°S-60°N), showing the location of PRA associated with ENSO. Usually the teleconnection pattern is ok (rmse ~ 0.28mm/day/°C). The left and right maps show respectively the reference and the model. The main metric derived is the spatial RMSE between the model map and the reference map. The second metric derived is the spatial correlation between the model map and the reference map.
+**Figure 1**: structure of precipitation anomalies (PRA) on Earth (between 60°S-60°N), showing the location of PRA associated with ENSO. Usually the teleconnection pattern is ok (rmse ~ 0.28mm/day/°C). The left and right maps show respectively the reference and the model. The main metric derived is the spatial RMSE between the model map and the reference map.
 ### Dive down Level 2:
 The second level shows the same diagnostic with La Niña (norm. December Niño3.4 SSTA < -0.75) and El Niño (norm. December Niño3.4 SSTA > 0.75) events composites.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_tel_CNRM-CM5_r1i1p1_EnsoPrMapDjf_diagnostic_divedown02_v2.png" width="10000">
