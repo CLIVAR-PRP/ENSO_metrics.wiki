@@ -19,7 +19,7 @@ ENSO properties (absolute value of the relative difference):
 * ENSO seasonal timing ([ENSO_seasonality](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSeasonality))
 
 ENSO teleconnections pattern (spatial RMSE):
-* spatial precipitation pattern during boreal winter ([teleconnection_PR_DJF](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoPrMapDjf))
-* spatial precipitation pattern during boreal summer ([teleconnection_PR_JJA](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoPrMapJja))
-* spatial surface temperature pattern during boreal winter ([teleconnection_TS_DJF](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstMapDjf))
-* spatial surface temperature pattern during boreal summer ([teleconnection_TS_JJA](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstMapJja))
+* spatial precipitation pattern during boreal winter ([DJF_PR_teleconnection](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoPrMapDjf))
+* spatial precipitation pattern during boreal summer ([JJA_PR_teleconnection](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoPrMapJja))
+* spatial surface temperature pattern during boreal winter ([DJF_TS_teleconnection](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstMapDjf))
+* spatial surface temperature pattern during boreal summer ([JJA_TS_teleconnection](https://github.com//CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstMapJja))
