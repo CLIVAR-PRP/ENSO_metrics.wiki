@@ -4,13 +4,7 @@ Computes the zonal root mean square error (RMSE) of equatorial Pacific (150°E-9
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 GPCPv2.3 1979-2018 (main)
 
-20CRv2 1871-2012
-
-CMAP 1979-2018
-
-ERA-Interim 1979-2018
-
-NCEP2 1979-2018
+20CRv2 1871-2012, CMAP 1979-2018, ERA-Interim 1979-2018, NCEP2 1979-2018
 ### [Region:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Regions)
 equatorial Pacific
 ### Regridding:
