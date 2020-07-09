@@ -5,6 +5,7 @@ Computes the spatial root mean square error (RMSE) of global (60°S-60°N) preci
 TropFlux and GPCPv2.3 1979-2018 (main)
 
 SST: 20CRv2 1871-2012, ERA-Interim 1979-2018, ERSSTv5 1854-2018, HadISST 1870-2018, NCEP2 1979-2018
+
 PR: 20CRv2 1871-2012, CMAP 1979-2018, ERA-Interim 1979-2018, NCEP2 1979-2018
 ### [Region:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Regions)
 Niño3.4, global60
