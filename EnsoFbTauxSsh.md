@@ -1,6 +1,6 @@
 ## Taux-SSH_feedback: coupling between Taux anomalies in the western equatorial Pacific and SSH anomalies in the eastern equatorial Pacific
 ### Description:
-Computes sea surface height anomalies (SSHA) in the eastern equatorial Pacific (horizontal Niño3 average) regressed onto zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average).
+Computes sea surface height anomalies (SSHA; used as a proxy for subsurface temperature) in the eastern equatorial Pacific (horizontal Niño3 average) regressed onto zonal wind stress anomalies (TauxA) in the western equatorial Pacific (horizontal Niño4 average).
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 TropFlux and AVISO 1993-2018 (main)
 
