@@ -12,22 +12,22 @@ Pre-processing of data:
 ### Metrics list
 
 Time-mean climate (RMSE):
-* Zonal mean equatorial Pacific sea surface temperature (SST) ([BiasSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasSstLonRmse))
-* Zonal mean equatorial Pacific zonal wind stress (Taux) ([BiasTauxLonRmse](https://github.com/eguil/ENSO_metrics/wiki/BiasTauxLonRmse))
+* Zonal mean equatorial Pacific sea surface temperature (SST) ([eq_SST_bias](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/BiasSstLonRmse))
+* Zonal mean equatorial Pacific zonal wind stress (Taux) ([eq_Taux_bias](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/BiasTauxLonRmse))
 
 ENSO pattern (RMSE):
-* Zonal SSTA during ENSO ([EnsoSstLonRmse](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstLonRmse))
+* Zonal SSTA during ENSO ([ENSO_pattern](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstLonRmse))
 
 ENSO properties (absolute value of the relative difference):
-* ENSO amplitude ([EnsoAmpl](https://github.com/eguil/ENSO_metrics/wiki/EnsoAmpl))
-* ENSO seasonal timing ([EnsoSeasonality](https://github.com/eguil/ENSO_metrics/wiki/EnsoSeasonality))
-* ENSO skewness ([EnsoSstSkew](https://github.com/eguil/ENSO_metrics/wiki/EnsoSstSkew))
-
-Are oceanic processes controling ENSO? (absolute value of the relative difference):
-* Proportion of oceanic processes leading to ENSO ([EnsodSstOce](https://github.com/eguil/ENSO_metrics/wiki/EnsodSstOce))
+* ENSO amplitude ([ENSO_amplitude](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoAmpl))
+* ENSO seasonal timing ([ENSO_easonality](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSeasonality))
+* ENSO skewness ([ENSO_asymmetry](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoSstSkew))
 
 ENSO feedbacks (absolute value of the relative difference):
-* Total heat flux feedback ([EnsoFbSstThf](https://github.com/eguil/ENSO_metrics/wiki/EnsoFbSstThf))
-* SST-to-Taux feedback ([EnsoFbSstTaux](https://github.com/eguil/ENSO_metrics/wiki/EnsoFbSstTaux))
-* Taux-to-SSH feedback ([EnsoFbTauxSsh](https://github.com/eguil/ENSO_metrics/wiki/EnsoFbTauxSsh))
-* SSH-to-SST feedback ([EnsoFbSshSst](https://github.com/eguil/ENSO_metrics/wiki/EnsoFbSshSst))
+* SST-Taux feedback ([SST-Taux_feedback](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoFbSstTaux))
+* Taux-SSH feedback ([Taux-SSH_feedback](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoFbTauxSsh))
+* SSH-SST feedback ([SSH-SST_feedback](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoFbSshSst))
+* SST-NHF feedback ([SST-NHF_feedback](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsoFbSstThf))
+
+Are oceanic processes controling ENSO? (absolute value of the relative difference):
+* Proportion of oceanic processes leading to ENSO ([ocean_driven_SST](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/EnsodSstOce))
