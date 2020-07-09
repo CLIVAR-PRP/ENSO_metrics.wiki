@@ -27,10 +27,9 @@ None
 monthly
 ### Units:
 % of error
-### Variable name:
-sea surface height (SSH)
-
-sea surface temperature (SST)
+### Variable names:
+ - sea surface height (SSH)
+ - sea surface temperature (SST)
 ### Dive down Level 1:
 The first level shows the diagnostic used to compute the metric and highlight the difference between the model and the reference.
 <img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_proc_CNRM-CM5_r1i1p1_EnsoFbSshSst_diagnostic_divedown01_v2.png" width="10000">
