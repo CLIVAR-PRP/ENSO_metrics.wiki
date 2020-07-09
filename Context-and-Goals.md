@@ -13,6 +13,6 @@ Each metrics was then precisely defined with:
 
 This pilot implementation of an independent ENSO metrics package which science contents and choices are governed by the CLIVAR ENSO experts, and currently written in python and used by an external PMP driver, offers a first proof of concept of a clear science /  IT interface. The current step is to include this package in the ESMValTool software infrastructure, further improving the science/IT interface. This initial attempt will help us understand the concepts for the science governance and associated technical challenges to be respectively addressed by the science community (within WCRP) and by software and data engineers (as initially planned in the European IS-ENES3 effort).
 
-![Model evaluation workflow](https://pagesperso.locean-ipsl.upmc.fr/ericg/model_eval_workflow.png)
+![Model evaluation workflow](https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/pillars_model_evaluation.png)
 
 **Figure 1**: Illustration of the proposed framework for community consensus climate model evaluation. The separation of concerns is organised around three type of actors: climate information users, climate experts and software and data engineers. Recognising that these three types of actors have different scopes, expectations, community organisations and workflow (vertical arrows), the governance of each type and the interfaces between them (grey arrows) need to be articulated.
