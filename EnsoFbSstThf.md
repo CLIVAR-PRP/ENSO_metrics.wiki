@@ -29,7 +29,7 @@ None
 monthly
 ### Units:
 % of error
-### Variable name:
+### Variable names:
  - sea surface temperature (SST)
  - net surface heat flux (NHF; sum of latent and sensible heat fluxes and longwave and shortwave radiations)
 ### Dive down Level 1:
