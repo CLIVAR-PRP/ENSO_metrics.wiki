@@ -28,9 +28,9 @@ The first level shows the diagnostic used to compute the metric and highlight th
 **Figure 1**: bias in the zonal structure of the amplitude of the mean seasonal cycle of sea surface temperature (SST) in the equatorial Pacific (5°S-5°N averaged). The black and blue curves show respectively the reference and the model. The metric derived is the zonal RMSE between the model curve and the reference curve
 ### Dive down Level 2:
 The second level shows the broader picture to better understand the spatial pattern of the bias: the map of the amplitude of the mean seasonal cycle in the equatorial Pacific
-<img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalPrLatRmse_diagnostic_divedown02.png" width="10000">
+<img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalSstLonRmse_diagnostic_divedown02.png" width="10000">
 **Figure 2**: bias of the amplitude of the mean seasonal cycle of sea surface temperature (SST) in the equatorial Pacific. The left and right maps show respectively the reference and the model
 ### Dive down Level 3:
 The third level shows the zonal structure of the mean seasonal cycle in a Hovmöller diagram
-<img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalPrLonRmse_diagnostic_divedown03.png" width="10000">
+<img src="https://github.com/CLIVAR-PRP/ENSO_metrics/blob/master/misc/cmip5_historical_ENSO_perf_CNRM-CM5_r1i1p1_SeasonalSstLonRmse_diagnostic_divedown03.png" width="10000">
 **Figure 3**: zonal structure of the mean seasonal cycle of sea surface temperature (SST) in the equatorial Pacific (5°S-5°N averaged). The left and right maps show respectively the reference and the model
