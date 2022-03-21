@@ -9,6 +9,8 @@
 
 [Science-IT interface](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Science-IT-Interface)
 
+[Install](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/install)
+
 Metrics
 * Background climatology
   - [double_ITCZ_bias](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/BiasPrLatRmse)
