@@ -10,7 +10,7 @@
 [Science-IT interface](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Science-IT-Interface)
 
 [Install](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/install)
-*  [Install using conda-forge]https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Install-using-conda-forge-(recommended))
+*  [Install using conda-forge](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Install-using-conda-forge-(recommended))
 
 Metrics
 * Background climatology
