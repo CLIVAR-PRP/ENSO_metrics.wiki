@@ -13,6 +13,6 @@ Planton, Y., E. Guilyardi, A. T. Wittenberg, J. Lee, P. J. Gleckler, T. Bayr, S.
 
 _Contacts:_
  * CLIVAR ENSO: Eric Guilyardi (<eric.guilyardi@locean-ipsl.upmc.fr>), Yann Planton (<yann.planton@noaa.gov>), Andrew Wittenberg (<andrew.wittenberg@noaa.gov>)
- * PCMDI Metrics Package : Peter Gleckler (<gleckler1@llnl.gov>) and Jiwoo Lee (<lee1043@llnl.gov>)
+ * PCMDI Metrics Package : Jiwoo Lee (<lee1043@llnl.gov>) and Peter Gleckler (<gleckler1@llnl.gov>)
  * ESMValTool: Veronika Eyring (<veronika.eyring@dlr.de>), Axel Lauer (<axel.lauer@dlr.de>)
  
