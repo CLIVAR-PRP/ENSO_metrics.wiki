@@ -2,6 +2,6 @@ We offer two paths to install the ENSO Metrics Package. The recommended method i
 
 * [Conda-forge installation (recommended)](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Install-using-conda-forge-(recommended))
 
-* [Install from source code]
+* [Install from source code](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Install-from-source-code)
 
 A primary advantage of the Anaconda install path is that it is user-centric. This allows users on super computing systems with limited permissions to fully configure their local ENSO Metrics package install.
