@@ -4,4 +4,4 @@ We offer two paths to install the ENSO Metrics Package. The recommended method i
 
 * Install-from-source-code
 
-A primary advantage of the Anaconda install path is that it is user-centric. This allows users on super computing systems with limited permissions to fully configure their local ENSO metrics package install.
+A primary advantage of the Anaconda install path is that it is user-centric. This allows users on super computing systems with limited permissions to fully configure their local ENSO Metrics package install.
