@@ -4,7 +4,7 @@ Computes the amount of cooling (warming) by anomalous ocean circulation needed t
 ### [Reference observations:](https://github.com/CLIVAR-PRP/CLIVAR2020-ENSO-metrics/wiki/Reference-Observations)
 TropFlux 1979-2018 (main)
 
-NHF: 20CRv2 1871-2012, ERA-Interim 1979-2018, NCEP2 1979-2018
+NHF: 20CRv2 1871-2012, ERA-Interim 1979-2018, NCEP2 1979-2018  
 SST: 20CRv2 1871-2012, ERA-Interim 1979-2018, ERSSTv5 1854-2018, HadISST 1870-2018, NCEP2 1979-2018
 ### [Region:](https://github.com/CLIVAR-PRP/CLIVAR2020-ENSO-metrics/wiki/Reference-Regions)
 Niño3, Niño3.4
