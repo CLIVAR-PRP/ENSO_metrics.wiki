@@ -1,7 +1,7 @@
 ### Equatorial Pacific:
 150°E-90°W, 5°S-5°N
 ### Eastern Pacific:
-150°W-90°W, 5°S-5°N
+150°W-90°W, 15°S-15°N
 ### Global60
 0-360°E, 60°S-60°N
 ### Niño3:
