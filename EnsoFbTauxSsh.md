@@ -4,8 +4,7 @@ Computes sea surface height anomalies (SSHA; used as a proxy for subsurface temp
 ### [Reference observations:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Observations)
 TropFlux and AVISO 1993-2018 (main)
 
-SSH: GODAS 1980-2018, SODA3.4.2 1979-2018
-
+SSH: GODAS 1980-2018, SODA3.4.2 1979-2018  
 Taux: 20CRv2 1871-2012, ERA-Interim 1979-2018, NCEP2 1979-2018
 ### [Region:](https://github.com/CLIVAR-PRP/ENSO_metrics/wiki/Reference-Regions)
 Niño3, Niño4
