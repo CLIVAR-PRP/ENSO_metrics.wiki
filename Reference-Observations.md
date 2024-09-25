@@ -65,17 +65,27 @@
  - MEaSUREs Gridded sea surface height above sea level Version 2205
  - See [Fournier et al. (2022)](https://deotb6e7tfubr.cloudfront.net/s3-edaf5da92e0ce48fb61175c28b67e95d/podaac-ops-cumulus-docs.s3.us-west-2.amazonaws.com/merged_alt/open/L4/docs/Documentation_SSH_Measures_V2205_Final.pdf?A-userid=None&Expires=1727274660&Signature=pgl2DbET~caROLy~U0V7QGELximxHyXfYzYRRPh1BEH7A-vHCEQkKoDAf-IhB9C5LrGEU1kqhaf8Cfz7xHWY8BJeN2gBqTlN3skETb~ZIQj3YgV5OjQijHHPOrB8RQ4R0C9rTLHq9bREgtsOXQZ1m5cG9RQYOIVcwJ8aXrL-26aVTg-1ryl06fBUfWDp40fGymVRdMpWKU2i63lwkqirC8D0T84un5UZdshntdXanICpuVLTIefl0CsvHW96gPL3uVrir7dShlskPCXRThQGnedgW8CStIntVrozZmh7skodhar6cXAeVN5kjuIkY2XOvkV5F7q4wMcZ5Fkn9Mfb~A__&Key-Pair-Id=KNV7N4BJZJBXA)
  - Can be downloaded from https://podaac.jpl.nasa.gov/dataset/SEA_SURFACE_HEIGHT_ALT_GRIDS_L4_2SATS_5DAY_6THDEG_V_JPL2205
- - Monthly sst is used over the period 1993-2021
+ - Monthly ssh is used over the period 1993-2021
 ### NCEP2:
  - Global atmospheric reanalysis from 1979-present
  - See [Kanamitsu et al. (2002)](https://doi.org/10.1175/BAMS-83-11-1631)
  - Can be downloaded from https://psl.noaa.gov/data/gridded/data.ncep.reanalysis2.html
- - Monthly hfls, hfss, pr, psl, rlds, rlus, rsds, rsus, taux, ts are used over the period 1979-2018
+ - Monthly hfls, hfss, pr, psl, rlds, rlus, rsds, rsus, taux, ts are used over the period 1979-2023
+### OAFlux-ISCCP:
+ - Objectively Analyzed air-sea Fluxes (OAFlux) and International Satellite Cloud Climatology Project (ISCCP) data
+ - See [Yu and Weller (2007)](https://doi.org/10.1175/BAMS-88-4-527) and [Zhang et al. (2004)](https://doi.org/10.1029/2003JD004457)
+ - Can be downloaded from https://oaflux.whoi.edu/heat-flux/
+ - Monthly hfls, hfss, lwr, sst, swr are used over the period 1984-2009
+### ORAS5:
+ - Global oceanic reanalysis from 1958-present
+ - See [Zuo et al. (2019)](https://doi.org/10.5194/os-15-779-2019)
+ - Can be downloaded from https://cds.climate.copernicus.eu/cdsapp#!/search?type=dataset
+ - Monthly nhf, ssh, sst, taux are used over the period 1979-2022
 ### SODA3.4.2:
  - Global ocean reanalysis from 1979-2018, forced by the momentum flux, heat flux and fresh water flux from ERA-Interim
  - See [Carton et al. (2018)](https://doi.org/10.1175/JCLI-D-18-0149.1)
  - Can be downloaded from https://www2.atmos.umd.edu/%7Eocean/index.htm
- - Monthly hfls, hfss, pr, psl, rlds, rlus, rsds, rsus, taux, ts are used over the period 1979-2018
+ - Monthly nhf, sst, taux are used over the period 1979-2018
 ### TropFlux:
  - Tropical (30°S-30°N) daily and monthly fluxes, SST and wind stress from 1979-present mainly derived from a combination of ERA-Interim and ISCCP corrected using Global Tropical Moored Buoy Array data
  - See Praveen Kumar et al. ([2012](https://doi.org/10.1007/s00382-011-1115-0), [2013](https://doi.org/10.1007/s00382-012-1455-4))
